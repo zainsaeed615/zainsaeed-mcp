@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.zainsaeed/hire-zain",
+  "title": "Zain Saeed: hire a web developer",
+  "description": "Hire Zain Saeed (Fiverr Millionaire) for WordPress, Shopify and Next.js: services, prices, quotes.",
+  "status": "active",
+  "version": "1.0.0",
+  "websiteUrl": "https://zainsaeed.com/mcp/",
+  "repository": {
+    "url": "https://github.com/zainsaeed615/zainsaeed-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zainsaeed.com/mcp/"
+    }
+  ]
+}
