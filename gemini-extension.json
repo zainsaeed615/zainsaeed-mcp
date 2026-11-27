@@ -1,7 +1,7 @@
 {
   "name": "hire-zain",
-  "version": "1.0.0",
-  "description": "Hire Zain Saeed (Fiverr Millionaire, $1M+ in orders) for WordPress, Shopify, Next.js and web app work. Look up services, prices and past projects, and send a quote request.",
+  "version": "1.1.0",
+  "description": "Hire Zain Saeed (Fiverr Millionaire, $1M+ in orders) for WordPress, Shopify, Next.js and web app work. Look up services and past projects, and send a quote request.",
   "mcpServers": {
     "zainsaeed": {
       "httpUrl": "https://zainsaeed.com/mcp/"
